@@ -7,7 +7,7 @@ It is built on top of the excellent [ZenSVI](https://github.com/koito19960406/Ze
 
 ## Requirements
 
-- Python 3.10+
+- Python 3.11+
 - [Mapillary API Key](https://www.mapillary.com/dashboard/developers)
 
 ## Installation
