@@ -98,7 +98,7 @@ plotly==6.0.1
 polars-lts-cpu==0.20.31
 prompt-toolkit==3.0.53
 propcache==0.3.0
-protobuf==4.25.8
+protobuf==5.29.6
 psutil==5.9.8
 ptyprocess==0.7.0
 pure-eval==0.2.4
